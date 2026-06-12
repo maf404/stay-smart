@@ -1,0 +1,6 @@
+[2026-06-12T03:49:07.542Z] GET http://localhost:8417/index.html → 200 (85ms, 2572B)
+[2026-06-12T03:49:07.632Z] GET https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Caveat:wght@600&display=swap → pending (?ms, ?B)
+[2026-06-12T03:49:07.632Z] GET http://localhost:8417/styles.css → 200 (3ms, 3631B)
+[2026-06-12T03:49:07.632Z] GET http://localhost:8417/app.js → 404 (6ms, ?B)
+[2026-06-12T03:49:10.528Z] GET https://fonts.gstatic.com/s/caveat/v23/WnznHAc5bAfYB2QRah7pcpNvOx-pjSx6eIWpYQ.woff2 → 200 (120ms, 51780B)
+[2026-06-12T03:49:10.528Z] GET https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yw.woff2 → 200 (112ms, 27475B)

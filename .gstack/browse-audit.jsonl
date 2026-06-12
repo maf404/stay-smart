@@ -1,0 +1,5 @@
+{"ts":"2026-06-12T03:49:07.378Z","cmd":"viewport","args":"375x740","origin":"about:blank","durationMs":7,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-06-12T03:49:10.529Z","cmd":"goto","args":"http://localhost:8417/index.html","origin":"http://localhost:8417/index.html","durationMs":2993,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-06-12T03:49:10.670Z","cmd":"console","args":"--errors","origin":"http://localhost:8417/index.html","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-06-12T03:49:10.810Z","cmd":"js","args":"document.documentElement.scrollWidth + 'x' + document.documentElement.clientWidth + ' overflow:' + (document.documentElement.scrollWidth > document.documentElement.clientWidth)","origin":"http://localhost:8417/index.html","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-06-12T03:49:11.107Z","cmd":"screenshot","args":"C:/Users/matia/AppData/Local/Temp/t1-mobile.png","origin":"http://localhost:8417/index.html","durationMs":158,"status":"ok","hasCookies":false,"mode":"launched"}
