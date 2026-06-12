@@ -97,3 +97,8 @@ p{max-width:70ch}
 .sr-only{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
 .reveal{opacity:0;transform:translateY(12px);transition:opacity .3s ease-out var(--d,0ms),transform .3s ease-out var(--d,0ms)}
 .reveal.shown{opacity:1;transform:none}
+@media print{.reveal{opacity:1;transform:none}.topbar{position:static}.copy-btn{display:none}}
+.course-card .steps{margin:12px 0 0;padding-left:20px;font-size:.9375rem;display:grid;gap:6px}
+.course-card .steps li::marker{color:var(--primary);font-weight:700}
+.course-card .note{font-size:.875rem;color:var(--muted);margin:12px 0 0}
+.fineprint{font-size:.875rem;color:var(--muted);margin-top:24px}
