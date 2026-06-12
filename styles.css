@@ -95,3 +95,5 @@ p{max-width:70ch}
   color:var(--muted);margin:28px 0 12px}
 .rules{margin-top:36px}
 .sr-only{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.reveal{opacity:0;transform:translateY(12px);transition:opacity .3s ease-out var(--d,0ms),transform .3s ease-out var(--d,0ms)}
+.reveal.shown{opacity:1;transform:none}
